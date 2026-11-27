@@ -14,8 +14,19 @@ From `riemannHypothesis` (file `WallsMeetRHSharp_v1.0_11-27-2026.lean`, namespac
 | `theta_sub_le_sqrt_log_cube_of_RH` | \|θ(x) − x\| ≤ C·√x·(log x)³ |
 | `primeCounting_sub_logIntegral_le_of_RH` | for every δ > 0: \|π(x) − Li(x)\| ≤ C·x^(1/2+δ) |
 | `primeCounting_sub_logIntegral_le_sqrt_log_sq_of_RH` | \|π(x) − Li(x)\| ≤ C·√x·(log x)² |
+| `psi_sub_le_sqrt_log_sq_of_RH` (VonKoch file) | \|ψ(x) − x\| ≤ C·√x·(log x)², von Koch's form |
+| `theta_sub_le_sqrt_log_sq_of_RH` (VonKoch file) | \|θ(x) − x\| ≤ C·√x·(log x)² |
+| `primeCounting_sub_logIntegral_le_sqrt_log_of_RH` (VonKoch file) | \|π(x) − Li(x)\| ≤ C·√x·log x |
 
-The route: a bound on ζ′/ζ to the right of the critical line, uniform in the distance to it (every zero in Tau Ceti's window has real part 1/2 by RH), then Tau Ceti's smoothed Perron contour estimate, the smoothed-to-sharp ψ comparison, and a θ-to-π transfer. Not formalized here: von Koch's exact ψ(x) − x = O(√x·(log x)²), π(x) − Li(x) = O(√x·log x), and Schoenfeld's explicit constants.
+From the generalized Riemann hypothesis for Dirichlet L-functions (same repository's `LFunction_eq_zero_re`), file `WingFamiliesGRH_v1.0_11-27-2026.lean`:
+
+| Theorem | Statement |
+|---|---|
+| `logDeriv_LFunction_le_of_GRH_gap` | for a nonprincipal χ: ‖L′/L(s, χ)‖ ≤ (C/a)·log(\|Im s\|+2) for 1/2 + a ≤ Re s ≤ 2 |
+| `psi_chi_le_of_GRH` | for a nonprincipal χ: \|Σ_{n≤x} χ(n)Λ(n)\| ≤ C·√x·(log x)³ |
+| `wing_families_meet_grh` | primes ≡ 1 and ≡ 5 (mod 6) each number Li(x)/2 + O(√x·(log x)²), and their difference is O(√x·(log x)²) |
+
+The route: a bound on ζ′/ζ to the right of the critical line, uniform in the distance to it (every zero in Tau Ceti's window has real part 1/2 by RH), then Tau Ceti's smoothed Perron contour estimate, the smoothed-to-sharp ψ comparison, and a θ-to-π transfer. Von Koch's form (`WallsMeetRHVonKoch_v1.0_11-27-2026.lean`) comes from a kernel-checked truncated explicit formula: a rectangle [1/4, 1 + 1/log x] × [−T, T], a residue at every zero of ζ inside it (each on Re s = 1/2), Tau Ceti's rectangle residue theorem and safe heights. Not formalized here: Schoenfeld's explicit constants.
 
 An earlier, weaker file (`WallsMeetRH_v1.0_11-27-2026.lean`) gets a power saving x^(1−δ) through Tau Ceti's Ingham transfer.
 
