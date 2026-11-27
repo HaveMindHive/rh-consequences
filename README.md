@@ -34,6 +34,10 @@ An earlier, weaker file (`WallsMeetRH_v1.0_11-27-2026.lean`) gets a power saving
 
 Both files also carry an application to Turaq Rayn-McLean's wall count W(N) = 2 + #{n ≤ N passing the wall test}, proven equal to π(N) (`prime_count_walls`; the wall test reads every block 6j ± 1 by its own wall index, see [mirror-numbers](https://github.com/HaveMindHive/mirror-numbers)): `walls_meet_rh_half` (|W(N) − Li(N)| ≤ C·N^(1/2+δ)) and `walls_meet_rh_sqrt` (≤ C·√N·(log N)², N ≥ 55).
 
+## Schoenfeld's constant
+
+Schoenfeld's exact bounds |ψ(x) − x|, |θ(x) − x| ≤ √x·(log x)²/(8π), for every x ≥ 10¹⁵, are now proven from the formalized Riemann hypothesis in [schoenfeld-lean](https://github.com/HaveMindHive/schoenfeld-lean). Paper: [DOI 10.5281/zenodo.24606897](https://doi.org/10.5281/zenodo.24606897).
+
 ## Check it
 
 You need a built clone of `leanprover-community/riemann-hypothesis` (tested at commit `8c828ed`, Lean v4.37.0-rc1), with the Tau Ceti modules these files import available in its `.lake`:
