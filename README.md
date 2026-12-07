@@ -1,3 +1,5 @@
+> **This repository has moved.** It now lives at [HaveMindMedia/rh-lean/rh-consequences](https://github.com/HaveMindMedia/rh-lean/tree/main/rh-consequences), with its full history. This copy is archived and read-only.
+
 # rh-consequences
 
 Prime-counting consequences of the Riemann hypothesis, proven in Lean 4 **inside the environment of the community proof of RH** ([leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis), proof by Levent Alpöge with Claude). Every result below is derived from that repository's `riemannHypothesis : RiemannHypothesis` and uses only the standard axioms (`propext`, `Classical.choice`, `Quot.sound`); no `sorry`, no `admit`, no `native_decide`.
